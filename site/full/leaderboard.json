@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-28T20:11:45+00:00",
+ "built_at": "2026-11-28T20:11:52+00:00",
  "contenders": [
   "sub:guess-search",
   "sub:hybrid-v4",
@@ -16,9 +16,9 @@
    "anchor": false,
    "contender": true,
    "sets": 80,
-   "elo": 1819.8909243711703,
-   "king_elo": 1720.7458808188924,
-   "score_elo": 1619.2456755839194
+   "elo": 1819.3266174617252,
+   "king_elo": 1720.6251548669343,
+   "score_elo": 1619.1633565683492
   },
   {
    "key": "sub:hybrid-v4",
@@ -27,10 +27,10 @@
    "author": "Yosif Elessawi",
    "anchor": false,
    "contender": true,
-   "sets": 140,
-   "elo": 1499.4689893424593,
-   "king_elo": 1513.1416973223254,
-   "score_elo": 1667.8172429163715
+   "sets": 160,
+   "elo": 1489.2901756465747,
+   "king_elo": 1510.891682608981,
+   "score_elo": 1665.3123592749614
   },
   {
    "key": "sub:kooz-bot",
@@ -39,10 +39,10 @@
    "author": "Abdulrahman Boudi",
    "anchor": false,
    "contender": true,
-   "sets": 180,
-   "elo": 1459.928723733639,
-   "king_elo": 1453.1697585192792,
-   "score_elo": 1609.3842698769636
+   "sets": 200,
+   "elo": 1468.0110279227588,
+   "king_elo": 1454.9615844491923,
+   "score_elo": 1611.2610773946237
   },
   {
    "key": "sub:bitter-net",
@@ -52,9 +52,9 @@
    "anchor": false,
    "contender": true,
    "sets": 180,
-   "elo": 1364.8422404445678,
-   "king_elo": 1399.5560853369277,
-   "score_elo": 1283.067822402449
+   "elo": 1365.980901620904,
+   "king_elo": 1399.8080057245204,
+   "score_elo": 1283.403314461914
   },
   {
    "key": "sub:bitter-search",
@@ -64,9 +64,9 @@
    "anchor": false,
    "contender": true,
    "sets": 140,
-   "elo": 1355.8691221081635,
-   "king_elo": 1413.3865780025753,
-   "score_elo": 1320.4849892202965
+   "elo": 1357.3912773480376,
+   "king_elo": 1413.713572350372,
+   "score_elo": 1320.8598923001514
   }
  ],
  "direct": [
@@ -154,10 +154,10 @@
   {
    "a": "sub:hybrid-v4",
    "b": "sub:kooz-bot",
-   "a_wins": 29,
-   "draws": 5,
-   "b_wins": 26,
-   "sets": 60,
+   "a_wins": 36,
+   "draws": 7,
+   "b_wins": 37,
+   "sets": 80,
    "clear": false
   }
  ],
