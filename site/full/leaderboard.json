@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-24T15:04:39+00:00",
+ "built_at": "2026-11-28T20:11:37+00:00",
  "contenders": [
   "sub:guess-search",
   "sub:hybrid-v4",
@@ -16,9 +16,9 @@
    "anchor": false,
    "contender": true,
    "sets": 80,
-   "elo": 1821.0280686172941,
-   "king_elo": 1720.7687343590958,
-   "score_elo": 1622.2557641993142
+   "elo": 1820.6542828611878,
+   "king_elo": 1720.6596641827944,
+   "score_elo": 1622.420001425432
   },
   {
    "key": "sub:hybrid-v4",
@@ -28,9 +28,9 @@
    "anchor": false,
    "contender": true,
    "sets": 140,
-   "elo": 1501.968438256311,
-   "king_elo": 1514.2364723459175,
-   "score_elo": 1674.0051119619118
+   "elo": 1500.5134009861779,
+   "king_elo": 1512.8996957713896,
+   "score_elo": 1673.6211169825456
   },
   {
    "key": "sub:kooz-bot",
@@ -40,9 +40,9 @@
    "anchor": false,
    "contender": true,
    "sets": 160,
-   "elo": 1466.5361152039388,
-   "king_elo": 1451.5749306727735,
-   "score_elo": 1622.89232210385
+   "elo": 1466.337988523963,
+   "king_elo": 1451.4617271456714,
+   "score_elo": 1622.9885733543485
   },
   {
    "key": "sub:bitter-net",
@@ -51,10 +51,10 @@
    "author": "Essam Gouda",
    "anchor": false,
    "contender": true,
-   "sets": 140,
-   "elo": 1369.095211943438,
-   "king_elo": 1412.1138435650203,
-   "score_elo": 1276.0729481996766
+   "sets": 160,
+   "elo": 1357.942086902867,
+   "king_elo": 1401.3358435296655,
+   "score_elo": 1266.627303932731
   },
   {
    "key": "sub:bitter-search",
@@ -63,20 +63,20 @@
    "author": "Essam Gouda",
    "anchor": false,
    "contender": true,
-   "sets": 120,
-   "elo": 1341.372165979018,
-   "king_elo": 1401.306019057193,
-   "score_elo": 1304.7738535352478
+   "sets": 140,
+   "elo": 1354.5522407258043,
+   "king_elo": 1413.6430693704792,
+   "score_elo": 1314.3430043049432
   }
  ],
  "direct": [
   {
    "a": "sub:bitter-net",
    "b": "sub:bitter-search",
-   "a_wins": 17,
-   "draws": 4,
-   "b_wins": 19,
-   "sets": 40,
+   "a_wins": 24,
+   "draws": 5,
+   "b_wins": 31,
+   "sets": 60,
    "clear": false
   },
   {
@@ -165,8 +165,8 @@
   "sub:guess-search",
   "sub:hybrid-v4",
   "sub:kooz-bot",
-  "sub:bitter-net",
-  "sub:bitter-search"
+  "sub:bitter-search",
+  "sub:bitter-net"
  ],
  "scale": 1500
 }

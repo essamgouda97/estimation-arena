@@ -70188,7 +70188,7 @@
   "sub:lowcard-wire",
   "random"
  ],
- "built_at": "2026-11-24T15:04:37+00:00",
+ "built_at": "2026-11-28T20:11:34+00:00",
  "anchor": "random",
  "anchor_rating": 400.0,
  "ladder": {
@@ -70549,9 +70549,9 @@
    ],
    "anchor": false,
    "code_name": "guess-search",
-   "elo_margin": 61.44668138480914,
-   "king_elo_margin": 53.766881805933146,
-   "score_elo_margin": 62.03609593570746,
+   "elo_margin": 61.4466813848091,
+   "king_elo_margin": 53.76688180593318,
+   "score_elo_margin": 62.0360959357075,
    "close_to": null
   },
   {
@@ -70692,9 +70692,9 @@
    ],
    "anchor": false,
    "code_name": "hybrid-v4",
-   "elo_margin": 47.22318410549083,
-   "king_elo_margin": 43.822611594373626,
-   "score_elo_margin": 51.516945102438186,
+   "elo_margin": 47.223184105490866,
+   "king_elo_margin": 43.822611594373605,
+   "score_elo_margin": 51.51694510243807,
    "close_to": null
   },
   {
@@ -70835,9 +70835,9 @@
    ],
    "anchor": false,
    "code_name": "kooz-bot",
-   "elo_margin": 41.47873985269484,
-   "king_elo_margin": 37.955441794033284,
-   "score_elo_margin": 45.88526872280378,
+   "elo_margin": 41.47873985269481,
+   "king_elo_margin": 37.9554417940333,
+   "score_elo_margin": 45.885268722803794,
    "close_to": "Hybrid v4"
   },
   {
@@ -70979,8 +70979,8 @@
    "anchor": false,
    "code_name": "bitter-search",
    "elo_margin": 43.10847618360319,
-   "king_elo_margin": 40.42222479234546,
-   "score_elo_margin": 47.65166520187524,
+   "king_elo_margin": 40.42222479234551,
+   "score_elo_margin": 47.65166520187516,
    "close_to": "Kooz bot"
   },
   {
@@ -71113,9 +71113,9 @@
    ],
    "anchor": false,
    "code_name": "bitter-net",
-   "elo_margin": 45.38693686192056,
-   "king_elo_margin": 42.325134337300796,
-   "score_elo_margin": 50.082788840461,
+   "elo_margin": 45.38693686192053,
+   "king_elo_margin": 42.32513433730079,
+   "score_elo_margin": 50.08278884046099,
    "close_to": "Self-taught + look-ahead"
   },
   {
@@ -71159,9 +71159,9 @@
    "versus": [],
    "anchor": true,
    "code_name": "Hybrid (B-Tig)",
-   "elo_margin": 38.991808092537646,
-   "king_elo_margin": 37.11556983985258,
-   "score_elo_margin": 36.107083667124,
+   "elo_margin": 38.99180809253768,
+   "king_elo_margin": 37.115569839852704,
+   "score_elo_margin": 36.10708366712379,
    "close_to": null
   },
   {
@@ -71302,9 +71302,9 @@
    ],
    "anchor": false,
    "code_name": "rl-hybrid",
-   "elo_margin": 43.421027691244944,
-   "king_elo_margin": 40.982546307195996,
-   "score_elo_margin": 48.33608772357472,
+   "elo_margin": 43.42102769124493,
+   "king_elo_margin": 40.982546307196,
+   "score_elo_margin": 48.33608772357466,
    "close_to": "Trained bot + look-ahead"
   },
   {
@@ -71445,9 +71445,9 @@
    ],
    "anchor": false,
    "code_name": "rl-pimc",
-   "elo_margin": 45.170762660992125,
-   "king_elo_margin": 42.381028850183164,
-   "score_elo_margin": 50.72279089109924,
+   "elo_margin": 45.170762660992104,
+   "king_elo_margin": 42.38102885018315,
+   "score_elo_margin": 50.72279089109916,
    "close_to": "Hybrid with Copycat cards"
   },
   {
@@ -71580,9 +71580,9 @@
    ],
    "anchor": false,
    "code_name": "rl-cards",
-   "elo_margin": 40.27689527766634,
-   "king_elo_margin": 37.840539281623755,
-   "score_elo_margin": 46.085475221138466,
+   "elo_margin": 40.27689527766631,
+   "king_elo_margin": 37.84053928162378,
+   "score_elo_margin": 46.085475221138566,
    "close_to": null
   },
   {
@@ -71622,9 +71622,9 @@
    "versus": [],
    "anchor": true,
    "code_name": "RL v2",
-   "elo_margin": 40.123428489395664,
-   "king_elo_margin": 37.71530982196096,
-   "score_elo_margin": 32.61255150931606,
+   "elo_margin": 40.12342848939569,
+   "king_elo_margin": 37.71530982196094,
+   "score_elo_margin": 32.61255150931601,
    "close_to": "Copycat with practice"
   },
   {
@@ -71765,9 +71765,9 @@
    ],
    "anchor": false,
    "code_name": "net-pimc",
-   "elo_margin": 41.5915797213711,
-   "king_elo_margin": 39.17795701329245,
-   "score_elo_margin": 48.142374370206745,
+   "elo_margin": 41.591579721371126,
+   "king_elo_margin": 39.17795701329243,
+   "score_elo_margin": 48.14237437020686,
    "close_to": null
   },
   {
@@ -71807,9 +71807,9 @@
    "versus": [],
    "anchor": true,
    "code_name": "PIMC",
-   "elo_margin": 41.88211153813996,
-   "king_elo_margin": 39.082329733165494,
-   "score_elo_margin": 32.65045792658914,
+   "elo_margin": 41.88211153813995,
+   "king_elo_margin": 39.08232973316545,
+   "score_elo_margin": 32.65045792658897,
    "close_to": "Copycat + look-ahead"
   },
   {
@@ -71849,9 +71849,9 @@
    "versus": [],
    "anchor": true,
    "code_name": "Search bot",
-   "elo_margin": 42.34598863659998,
-   "king_elo_margin": 39.38958328645142,
-   "score_elo_margin": 35.44339780166147,
+   "elo_margin": 42.34598863659996,
+   "king_elo_margin": 39.38958328645145,
+   "score_elo_margin": 35.4433978016616,
    "close_to": "Look-ahead"
   },
   {
@@ -71984,9 +71984,9 @@
    ],
    "anchor": false,
    "code_name": "pimc-clone",
-   "elo_margin": 45.4863912872867,
-   "king_elo_margin": 42.43902329505459,
-   "score_elo_margin": 53.2339764230628,
+   "elo_margin": 45.48639128728673,
+   "king_elo_margin": 42.439023295054575,
+   "score_elo_margin": 53.23397642306276,
    "close_to": "Look-ahead, tuned rules"
   },
   {
@@ -72124,8 +72124,8 @@
    "anchor": false,
    "code_name": "table-pressure",
    "elo_margin": 55.33692014947524,
-   "king_elo_margin": 50.09937500565791,
-   "score_elo_margin": 77.04435968128767,
+   "king_elo_margin": 50.099375005657926,
+   "score_elo_margin": 77.04435968128765,
    "close_to": null
   },
   {
@@ -72167,7 +72167,7 @@
    "code_name": "Heuristic",
    "elo_margin": 53.93798922049259,
    "king_elo_margin": 47.96889814710145,
-   "score_elo_margin": 55.094204539750436,
+   "score_elo_margin": 55.094204539750514,
    "close_to": null
   },
   {
@@ -72304,9 +72304,9 @@
    ],
    "anchor": false,
    "code_name": "cautious-heuristic",
-   "elo_margin": 58.1534124274938,
-   "king_elo_margin": 53.58881846320466,
-   "score_elo_margin": 77.55986971562149,
+   "elo_margin": 58.15341242749376,
+   "king_elo_margin": 53.58881846320463,
+   "score_elo_margin": 77.55986971562159,
    "close_to": "Basic rules"
   },
   {
@@ -72439,9 +72439,9 @@
    ],
    "anchor": false,
    "code_name": "highcard-wire",
-   "elo_margin": 76.89338920346573,
-   "king_elo_margin": 70.57611003438407,
-   "score_elo_margin": 97.98679176410951,
+   "elo_margin": 76.89338920346576,
+   "king_elo_margin": 70.57611003438404,
+   "score_elo_margin": 97.98679176410957,
    "close_to": null
   },
   {
@@ -72574,8 +72574,8 @@
    ],
    "anchor": false,
    "code_name": "lowcard-wire",
-   "elo_margin": 81.02779844445004,
-   "king_elo_margin": 74.18913856412449,
+   "elo_margin": 81.02779844445001,
+   "king_elo_margin": 74.18913856412448,
    "score_elo_margin": 103.09936470416892,
    "close_to": "Always highest card"
   },
@@ -72672,9 +72672,9 @@
    ],
    "anchor": false,
    "code_name": "llm-claude-api",
-   "elo_margin": 558.6228333889547,
-   "king_elo_margin": 558.0781114609387,
-   "score_elo_margin": 558.7356572442735
+   "elo_margin": 558.6228333889549,
+   "king_elo_margin": 558.0781114609388,
+   "score_elo_margin": 558.7356572442734
   }
  ]
 }
