@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-28T20:11:37+00:00",
+ "built_at": "2026-11-28T20:11:45+00:00",
  "contenders": [
   "sub:guess-search",
   "sub:hybrid-v4",
@@ -16,9 +16,9 @@
    "anchor": false,
    "contender": true,
    "sets": 80,
-   "elo": 1820.6542828611878,
-   "king_elo": 1720.6596641827944,
-   "score_elo": 1622.420001425432
+   "elo": 1819.8909243711703,
+   "king_elo": 1720.7458808188924,
+   "score_elo": 1619.2456755839194
   },
   {
    "key": "sub:hybrid-v4",
@@ -28,9 +28,9 @@
    "anchor": false,
    "contender": true,
    "sets": 140,
-   "elo": 1500.5134009861779,
-   "king_elo": 1512.8996957713896,
-   "score_elo": 1673.6211169825456
+   "elo": 1499.4689893424593,
+   "king_elo": 1513.1416973223254,
+   "score_elo": 1667.8172429163715
   },
   {
    "key": "sub:kooz-bot",
@@ -39,10 +39,10 @@
    "author": "Abdulrahman Boudi",
    "anchor": false,
    "contender": true,
-   "sets": 160,
-   "elo": 1466.337988523963,
-   "king_elo": 1451.4617271456714,
-   "score_elo": 1622.9885733543485
+   "sets": 180,
+   "elo": 1459.928723733639,
+   "king_elo": 1453.1697585192792,
+   "score_elo": 1609.3842698769636
   },
   {
    "key": "sub:bitter-net",
@@ -51,10 +51,10 @@
    "author": "Essam Gouda",
    "anchor": false,
    "contender": true,
-   "sets": 160,
-   "elo": 1357.942086902867,
-   "king_elo": 1401.3358435296655,
-   "score_elo": 1266.627303932731
+   "sets": 180,
+   "elo": 1364.8422404445678,
+   "king_elo": 1399.5560853369277,
+   "score_elo": 1283.067822402449
   },
   {
    "key": "sub:bitter-search",
@@ -64,9 +64,9 @@
    "anchor": false,
    "contender": true,
    "sets": 140,
-   "elo": 1354.5522407258043,
-   "king_elo": 1413.6430693704792,
-   "score_elo": 1314.3430043049432
+   "elo": 1355.8691221081635,
+   "king_elo": 1413.3865780025753,
+   "score_elo": 1320.4849892202965
   }
  ],
  "direct": [
@@ -100,10 +100,10 @@
   {
    "a": "sub:bitter-net",
    "b": "sub:kooz-bot",
-   "a_wins": 15,
-   "draws": 4,
-   "b_wins": 21,
-   "sets": 40,
+   "a_wins": 23,
+   "draws": 6,
+   "b_wins": 31,
+   "sets": 60,
    "clear": false
   },
   {
@@ -165,8 +165,8 @@
   "sub:guess-search",
   "sub:hybrid-v4",
   "sub:kooz-bot",
-  "sub:bitter-search",
-  "sub:bitter-net"
+  "sub:bitter-net",
+  "sub:bitter-search"
  ],
  "scale": 1500
 }
