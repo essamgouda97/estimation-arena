@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-05T20:52:41+00:00",
+ "built_at": "2026-12-05T20:52:48+00:00",
  "contenders": [
   "sub:guess-search",
   "sub:hybrid-v4",
@@ -16,9 +16,9 @@
    "anchor": false,
    "contender": true,
    "sets": 80,
-   "elo": 1819.2857015376046,
-   "king_elo": 1720.60224689789,
-   "score_elo": 1618.3167989744975
+   "elo": 1819.0503880750125,
+   "king_elo": 1720.4375675851184,
+   "score_elo": 1618.1151507983668
   },
   {
    "key": "sub:hybrid-v4",
@@ -27,10 +27,10 @@
    "author": "Yosif Elessawi",
    "anchor": false,
    "contender": true,
-   "sets": 160,
-   "elo": 1489.7168868610431,
-   "king_elo": 1511.3022106642065,
-   "score_elo": 1664.4861531859262
+   "sets": 180,
+   "elo": 1484.9189505125846,
+   "king_elo": 1508.1953303461842,
+   "score_elo": 1659.3247683231323
   },
   {
    "key": "sub:kooz-bot",
@@ -39,10 +39,10 @@
    "author": "Abdulrahman Boudi",
    "anchor": false,
    "contender": true,
-   "sets": 220,
-   "elo": 1464.945657475098,
-   "king_elo": 1454.3525929213392,
-   "score_elo": 1607.8029054330254
+   "sets": 240,
+   "elo": 1468.497642239866,
+   "king_elo": 1456.657795963444,
+   "score_elo": 1611.460770466213
   },
   {
    "key": "sub:bitter-net",
@@ -52,9 +52,9 @@
    "anchor": false,
    "contender": true,
    "sets": 220,
-   "elo": 1379.950472314871,
-   "king_elo": 1405.7169901375555,
-   "score_elo": 1304.3957377168085
+   "elo": 1380.6973333791282,
+   "king_elo": 1406.2114068118892,
+   "score_elo": 1305.2669890449583
   },
   {
    "key": "sub:bitter-search",
@@ -64,9 +64,9 @@
    "anchor": false,
    "contender": true,
    "sets": 160,
-   "elo": 1346.1012818113836,
-   "king_elo": 1408.0259593790088,
-   "score_elo": 1304.998404689742
+   "elo": 1346.8356857934089,
+   "king_elo": 1408.4978992933643,
+   "score_elo": 1305.8323213673298
   }
  ],
  "direct": [
@@ -154,17 +154,17 @@
   {
    "a": "sub:hybrid-v4",
    "b": "sub:kooz-bot",
-   "a_wins": 36,
+   "a_wins": 45,
    "draws": 7,
-   "b_wins": 37,
-   "sets": 80,
+   "b_wins": 48,
+   "sets": 100,
    "clear": false
   }
  ],
  "runoff": [
   "sub:guess-search",
-  "sub:hybrid-v4",
   "sub:kooz-bot",
+  "sub:hybrid-v4",
   "sub:bitter-net",
   "sub:bitter-search"
  ],
