@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-28T20:11:52+00:00",
+ "built_at": "2026-12-05T20:52:33+00:00",
  "contenders": [
   "sub:guess-search",
   "sub:hybrid-v4",
@@ -16,9 +16,9 @@
    "anchor": false,
    "contender": true,
    "sets": 80,
-   "elo": 1819.3266174617252,
-   "king_elo": 1720.6251548669343,
-   "score_elo": 1619.1633565683492
+   "elo": 1819.7949594454235,
+   "king_elo": 1720.6659954121403,
+   "score_elo": 1619.3589909325203
   },
   {
    "key": "sub:hybrid-v4",
@@ -28,9 +28,9 @@
    "anchor": false,
    "contender": true,
    "sets": 160,
-   "elo": 1489.2901756465747,
-   "king_elo": 1510.891682608981,
-   "score_elo": 1665.3123592749614
+   "elo": 1490.778723004648,
+   "king_elo": 1511.5680056899923,
+   "score_elo": 1666.7604597829843
   },
   {
    "key": "sub:kooz-bot",
@@ -40,9 +40,9 @@
    "anchor": false,
    "contender": true,
    "sets": 200,
-   "elo": 1468.0110279227588,
-   "king_elo": 1454.9615844491923,
-   "score_elo": 1611.2610773946237
+   "elo": 1469.111523408838,
+   "king_elo": 1455.4649430013264,
+   "score_elo": 1612.460110883171
   },
   {
    "key": "sub:bitter-net",
@@ -51,10 +51,10 @@
    "author": "Essam Gouda",
    "anchor": false,
    "contender": true,
-   "sets": 180,
-   "elo": 1365.980901620904,
-   "king_elo": 1399.8080057245204,
-   "score_elo": 1283.403314461914
+   "sets": 200,
+   "elo": 1375.5250278970846,
+   "king_elo": 1404.5609693418733,
+   "score_elo": 1299.0162070222038
   },
   {
    "key": "sub:bitter-search",
@@ -63,20 +63,20 @@
    "author": "Essam Gouda",
    "anchor": false,
    "contender": true,
-   "sets": 140,
-   "elo": 1357.3912773480376,
-   "king_elo": 1413.713572350372,
-   "score_elo": 1320.8598923001514
+   "sets": 160,
+   "elo": 1344.7897662440057,
+   "king_elo": 1407.7400865546676,
+   "score_elo": 1302.4042313791206
   }
  ],
  "direct": [
   {
    "a": "sub:bitter-net",
    "b": "sub:bitter-search",
-   "a_wins": 24,
-   "draws": 5,
-   "b_wins": 31,
-   "sets": 60,
+   "a_wins": 37,
+   "draws": 7,
+   "b_wins": 36,
+   "sets": 80,
    "clear": false
   },
   {
